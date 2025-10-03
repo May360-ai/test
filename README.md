@@ -1,1 +1,4 @@
-#Proyecto con Git flow
+# Proyecto con Git flow
+
+## TRABAJANDO CON GIT FLOW EN FEATURES
+## TRABAJANDO EN LA RELEASE 1.0.0
