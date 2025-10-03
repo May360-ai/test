@@ -1,1 +1,3 @@
-#Proyecto con Git flow
+# Proyecto con Git flow
+
+## TRABAJANDO CON GIT FLOW EN FEATURES
